@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masar — pick your skills, find the path</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="mark" data-i18n="mark">Masar</span><span class="sub" data-i18n="sub">Your skills → the roles they fit · 14 paths</span></div>
+  <span class="langs" role="group" aria-label="Language"><button type="button" data-lang="en" class="on">EN</button><button type="button" data-lang="ar">العربية</button></span>
+  <div class="score"><b id="p1">—</b><span data-i18n="score_lbl">top-1 accuracy<br>over 24 hand-written profiles</span></div>
+</header>
+
+<main>
+  <section class="pick">
+    <h2 data-i18n="pick_h">Pick your skills</h2>
+    <div class="chips" id="chips"></div>
+  </section>
+
+  <section class="result">
+    <h2 data-i18n="res_h">Roles that fit</h2>
+    <ol class="roles" id="roles"></ol>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
